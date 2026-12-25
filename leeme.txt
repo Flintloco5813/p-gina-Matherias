@@ -91,3 +91,4 @@ MATHERIAS.CL · INSTRUCCIONES PARA SUBIR EL SITIO
    - La versión anterior de la página quedó en anterior/index-anterior.html
      (fuera de la carpeta del sitio) por si quieres volver a ella.
    - Nuevo evento en Analytics: entrar_sala (con el nombre de la sala).
+   Prueba de publicación
