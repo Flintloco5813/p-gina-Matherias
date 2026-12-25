@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Blog de MatherIAs World</title>
+  <link>https://matherias.cl/blog/</link>
+  <description>Gamificación, IA en educación y convivencia escolar.</description>
+  <language>es-cl</language>
+  <item>
+    <title>Gamificación en el aula: 6 ideas para empezar sin gastar en tecnología</title>
+    <link>https://matherias.cl/blog/gamificacion-en-el-aula/</link>
+    <guid>https://matherias.cl/blog/gamificacion-en-el-aula/</guid>
+    <description>Qué es la gamificación, qué no es y seis formas simples de usar misiones, niveles y recompensas en tu sala de clases desde la próxima semana.</description>
+    <category>Gamificación</category>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Un profesor IA que pregunta en vez de responder</title>
+    <link>https://matherias.cl/blog/profesor-ia-que-pregunta/</link>
+    <guid>https://matherias.cl/blog/profesor-ia-que-pregunta/</guid>
+    <description>Por qué en MatherIAs World los chatbots hacen preguntas abiertas, sin alternativas, y cómo los propios estudiantes crean el contenido con el que conversan.</description>
+    <category>IA en educación</category>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Misiones de convivencia escolar: ideas para el patio, el pasillo y la sala</title>
+    <link>https://matherias.cl/blog/misiones-de-convivencia-escolar/</link>
+    <guid>https://matherias.cl/blog/misiones-de-convivencia-escolar/</guid>
+    <description>Ejemplos de misiones para reforzar la convivencia y el cuidado del entorno en el colegio, y cómo reconocerlas con anotaciones positivas.</description>
+    <category>Convivencia escolar</category>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+</channel>
+</rss>
