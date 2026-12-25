@@ -1597,11 +1597,24 @@ a,button,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation
 #portada .p-lienzo{background:#0a3d47 url(img/fondo-poster.jpg) center/cover no-repeat}
 #portada .p-lienzo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;border:0}
 
+/* ===== Ver demo en celular: antes de Logros, brillante y parpadeante ===== */
+#barra .b-demo.b-demo-cel{display:none}
+@media (max-width:760px),(max-height:500px) and (orientation:landscape){
+  #barra .b-nav{justify-content:flex-start}
+  #barra .b-demo.b-demo-cel{display:block;font:700 13px/1 "Fredoka",sans-serif;white-space:nowrap;padding:9px 11px;animation:demoParpadea 1.1s ease-in-out infinite}
+}
+@keyframes demoParpadea{
+  0%,100%{filter:brightness(1);box-shadow:inset 0 2px 0 #fff,0 0 0 2px #7a4a10,0 0 5px 1px rgba(255,225,90,.5)}
+  50%{filter:brightness(1.35) saturate(1.1);box-shadow:inset 0 2px 0 #fff,0 0 0 2px #fff,0 0 14px 6px rgba(255,240,120,1),0 0 26px 10px rgba(255,200,40,.85)}
+}
+@media (prefers-reduced-motion:reduce){#barra .b-demo.b-demo-cel{animation:none}}
+
 </style>
 </head>
 <body>
 <header id="barra">
   <a class="b-logo" href="#portada" aria-label="MatherIAs World, ir al inicio"><span class="l1">MATHERIAS</span><span class="l2">WORLD</span></a>
+  <a class="b-demo b-demo-cel" href="https://juego.matherias.cl/">Ver demo</a>
   <div class="b-carril">
   <button type="button" class="b-flecha izq" aria-label="Ver categorías anteriores" hidden>‹</button>
   <nav class="b-nav" aria-label="Secciones de la página">
