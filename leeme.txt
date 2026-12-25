@@ -1,0 +1,93 @@
+MATHERIAS.CL · INSTRUCCIONES PARA SUBIR EL SITIO
+================================================
+
+1) COPIA TU CARPETA img/
+   Esta carpeta no trae las imágenes. Copia dentro de ella tu carpeta img/
+   (la que tienes en el disco duro) tal como está. Debe quedar así:
+
+     matherias/
+       img/            <- tu carpeta con campus.jpg, icono.png, favicon-48.png, etc.
+                          (debe incluir directora.jpg, que va en este paquete)
+       blog/           <- portada del blog, artículos y rss.xml
+       css/blog.css    <- estilos del blog
+       js/blog.js      <- menú, cookies y filtros del blog
+       index.html
+       privacidad.html
+       404.html
+       favicon.ico
+       site.webmanifest
+       robots.txt
+       sitemap.xml
+       llms.txt
+       _headers
+       _redirects
+
+2) GOOGLE ANALYTICS
+   Ya está configurado con el ID G-3450Q5J97V en index.html y privacidad.html.
+   No tienes que cambiar nada.
+
+3) SUBE A NETLIFY
+   app.netlify.com > tu sitio > Deploys > arrastra la carpeta completa
+   donde dice "Drag and drop your site output folder here".
+   (Si usas GitHub, reemplaza los archivos del repositorio y haz push.)
+
+4) VER CUÁNTAS PERSONAS ENTRAN
+   En Google Analytics:
+   - Informes > Tiempo real: quién está en la página ahora mismo.
+   - Informes > Adquisición > Descripción general: usuarios por día y de dónde llegan.
+   - Informes > Interacción > Eventos: clics en los botones.
+
+   Eventos que se registran:
+     contacto_whatsapp     clic en cualquier botón de WhatsApp (con la sección)
+     clic_agendar_demo     clic en "Agendar demo" o "Comenzar la aventura"
+     clic_enlace_externo   clic en Facebook, Instagram, YouTube, etc.
+     demo_profesor_ia      respuesta en la demo del Profesor IA
+
+   Recomendado: en Administrar > Eventos, marca "contacto_whatsapp" como
+   evento clave. Así verás cuántos visitantes terminan escribiéndote.
+
+   Nota: solo se cuenta con detalle a quienes aceptan las cookies. Google
+   estima el resto, así que las cifras pueden ser algo menores a las reales.
+
+5) DESPUÉS DE SUBIR
+   - En Google Search Console envía https://matherias.cl/sitemap.xml
+   - Revisa la sección 4 de privacidad.html ("Datos dentro de la plataforma")
+     y ajústala a cómo funciona realmente la plataforma.
+
+6) CÓMO PUBLICAR UN ARTÍCULO NUEVO EN EL BLOG
+   a. Copia para-escribir/plantilla-articulo.html (está FUERA de la carpeta
+      del sitio, no la subas a Netlify).
+   b. Crea la carpeta blog/nombre-del-articulo/ (minúsculas, sin tildes,
+      palabras separadas por guiones) y guarda la copia ahí como index.html.
+   c. Reemplaza todo lo que está en MAYÚSCULAS: título, resumen, fecha,
+      imagen, tema y el texto del artículo. El nombre de la carpeta también
+      va en las direcciones (canonical, og:url y JSON-LD).
+   d. Agrega una tarjeta del artículo en:
+      - blog/index.html (la lista de artículos)
+      - index.html, sección "DESDE EL BLOG" (deja solo las 3 más recientes)
+   e. Agrega la dirección nueva en sitemap.xml, blog/rss.xml y llms.txt.
+   f. Sube la carpeta completa a Netlify y, en Google Search Console,
+      pide indexar la dirección del artículo nuevo.
+
+   Temas disponibles (etiqueta de color): Gamificación (amarillo),
+   IA en educación (cian), Convivencia escolar (lima). Para un tema nuevo,
+   usa e-violet como color.
+
+   Consejo: escribe sobre lo que buscan directores y profesores en Google
+   (por ejemplo "actividades de convivencia escolar" o "cómo usar IA en
+   clases"). Uno o dos artículos al mes, con constancia, es suficiente.
+
+7) NUEVA PORTADA: EL COLEGIO QUE SE RECORRE
+   index.html ahora es un colegio virtual: al bajar te acercas a la fachada,
+   se abren las puertas y caminas por el pasillo. Cada puerta abre una sala:
+   ¿Qué es MatherIAs?, Sala de Matemática (profesores IA), Patio (misiones),
+   Biblioteca y mural, Psicología y Psicopedagogía, Kiosco (perfil del
+   jugador), Sala de profesores (equipo), Sala de trofeos (logros) y
+   Dirección (para colegios).
+   - Cada sala tiene su propia dirección, por ejemplo matherias.cl/#equipo.
+   - Las direcciones antiguas siguen funcionando (#fundador abre la Sala
+     de profesores, #colegios abre Dirección, etc.).
+   - El botón "Mapa" lleva directo a cualquier sala.
+   - La versión anterior de la página quedó en anterior/index-anterior.html
+     (fuera de la carpeta del sitio) por si quieres volver a ella.
+   - Nuevo evento en Analytics: entrar_sala (con el nombre de la sala).

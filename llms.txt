@@ -1,0 +1,57 @@
+# MatherIAs World
+
+> MatherIAs World (también llamada MatherIAs o MatherIAs Educación) es una plataforma educativa chilena en formato de colegio virtual tipo RPG. Los estudiantes refuerzan el contenido curricular conversando con chatbots de IA que simulan profesores, y refuerzan la convivencia escolar y el cuidado del medio ambiente con misiones secundarias. Su lema es "Educación que te sube de nivel". Sitio oficial: https://matherias.cl/
+
+MatherIAs World fue creada por Diego Soto Zúñiga, profesor de Matemática (Universidad de Magallanes) y magíster en Sistemas y Computación (UFRN, Brasil), quien además está a cargo de la parte técnica. Su directora pedagógica es Andrea Francisca Céspedes Oñate, educadora diferencial y magíster en Neurodesarrollo, a cargo del diseño educativo, la inclusión y el acompañamiento de la implementación en los colegios. El sitio oficial es matherias.cl.
+
+## Qué ofrece
+
+- **Profesores IA:** chatbots con IA que simulan profesores en salas por asignatura. Hacen preguntas abiertas y el estudiante responde por escrito, sin alternativas.
+- **Contenido creado en comunidad:** estudiantes y docentes crean preguntas, respuestas, imágenes y videos que se incorporan al juego.
+- **Misiones secundarias:** limpiar el entorno, convivencia escolar, cumplir las normas, prevención sísmica, y huerto y reciclaje.
+- **Recompensas:** al completar misiones se ganan anotaciones positivas y gemas, que se canjean por skins en el kiosco escolar y permiten abrir nuevos sectores del colegio.
+- **Analítica educativa:** paneles para ver el avance de cada curso y estudiante.
+- **Perfil del jugador:** nivel, racha de días activos, gemas, anotaciones y compañeros de estudio. De cada estudiante solo se registra el nombre.
+
+## Salas del colegio
+
+- Pasillo
+- Biblioteca: guías, presentaciones y otros documentos que sube el profesor.
+- Mural del colegio: foro donde los estudiantes opinan y preguntan, y el profesor responde y deja tareas.
+- Sala de simulación de sismos: práctica de cómo actuar ante un sismo.
+- Sala de Matemática
+- Patio
+- Sala de Psicopedagogía y Sala de Psicología: siempre abiertas, para acompañamiento y bienestar.
+
+## Para quién es
+
+Establecimientos educacionales de Chile: equipos directivos, docentes y estudiantes. Los colegios se suman en tres pasos: solicitud de acceso, onboarding docente y piloto con un curso real.
+
+## Validación
+
+- Presentado en Chilevisión Noticias.
+- Seleccionado para exponer en el IV Congreso de Educación y Pedagogía de la Universidad de Chile y en INVEDUC 2027 (XXI Congreso Nacional y XV Congreso Internacional de Investigación Educativa, Universidad de Los Lagos).
+- Piloto implementado en el Colegio Isabel La Católica de Ñuñoa, con estudiantes y docentes reales.
+
+## Enlaces principales
+
+- [Sitio oficial de MatherIAs World](https://matherias.cl/): descripción de la plataforma, las salas, las misiones y el contacto.
+- [Política de privacidad](https://matherias.cl/privacidad.html)
+
+## Blog
+
+- [Blog de MatherIAs World](https://matherias.cl/blog/): artículos sobre gamificación, IA en educación y convivencia escolar.
+- [Gamificación en el aula: 6 ideas para empezar sin gastar en tecnología](https://matherias.cl/blog/gamificacion-en-el-aula/)
+- [Un profesor IA que pregunta en vez de responder](https://matherias.cl/blog/profesor-ia-que-pregunta/)
+- [Misiones de convivencia escolar: ideas para el patio, el pasillo y la sala](https://matherias.cl/blog/misiones-de-convivencia-escolar/)
+
+## Sobre el fundador
+
+- [Sitio del profesor Diego Soto Zúñiga](https://prof-diego-soto-zuniga.netlify.app/)
+- [Facebook](https://www.facebook.com/share/1EYdaXdxv9/)
+- [Instagram](https://www.instagram.com/mathetesonline)
+- [YouTube](https://www.youtube.com/@mathetesonline)
+
+## Contacto
+
+- WhatsApp: +56 9 3875 5003
