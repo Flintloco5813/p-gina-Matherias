@@ -1634,7 +1634,7 @@ a,button,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation
     <script>(function(){var v=document.getElementById('vidFondo'),c=navigator.connection||{};
       if(c.saveData||/(^|-)2g$/.test(c.effectiveType||''))return;
       if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-      v.src=innerWidth<761?'video/fondo-movil.mp4':'video/fondo.mp4';v.preload='auto';
+      v.src=innerWidth<761?'video/fondo-movil.mp4':'video/fondo.mp4?v=2';v.preload='auto';
       var p=v.play();if(p&&p.catch)p.catch(function(){});})();</script>
   </div>
   <div class="p-velo" aria-hidden="true"></div>
