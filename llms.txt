@@ -30,7 +30,7 @@ Establecimientos educacionales de Chile: equipos directivos, docentes y estudian
 ## Validación
 
 - Presentado en Chilevisión Noticias.
-- Seleccionado para exponer en el IV Congreso de Educación y Pedagogía de la Universidad de Chile y en INVEDUC 2027 (XXI Congreso Nacional y XV Congreso Internacional de Investigación Educativa, Universidad de Los Lagos).
+- Seleccionado para exponer en el IV Congreso de Educación y Pedagogía de la Universidad de Chile, en INVEDUC 2027 (XXI Congreso Nacional y XV Congreso Internacional de Investigación Educativa, Universidad de Los Lagos), y en el IV Congreso Desafíos en la Investigación Inter y Transdisciplinaria de la Universidad de La Frontera.
 - Piloto implementado en el Colegio Isabel La Católica de Ñuñoa, con estudiantes y docentes reales.
 
 ## Enlaces principales
